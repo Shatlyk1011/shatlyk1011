@@ -4,7 +4,7 @@ Check out my projects 👇
 
 #### Current Projects
 
-- 🎬 **[AhaReel ↗](https://www.ahareel.com)** — Create AI videos up to 2 minutes for Instagram, YouTube & TikTok.
+- 🎬 **[AhaReel ↗](https://www.ahareel.com)** — Create AI videos for Instagram, YouTube & TikTok.
 - 📚 **[System Tutor ↗](https://www.systemtutor.com)** — Software engineering courses (DSA, System Design, CSS etc.)
 - 🎨 **[Emerald UI](https://github.com/shatlyk1011/emerald-ui)** — UI components collection
 - 💼 **[Website](https://github.com/Shatlyk1011/personal-website)** — Personal website
